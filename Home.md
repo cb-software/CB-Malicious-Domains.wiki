@@ -1,4 +1,4 @@
 # CB Malicious Domains Wiki
 
 See...
-* [Classification of Malicious Domains](https://github.com/cb-software/CB-Malicious-Domains/wiki/classification-of-malicious-domains)
+* [Domains We Consider Malicious](https://github.com/cb-software/CB-Malicious-Domains/wiki/classification-of-malicious-domains)
