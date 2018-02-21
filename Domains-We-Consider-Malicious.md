@@ -5,6 +5,6 @@ Listed below are the types of domains we include in our block list.
 * PUP (sites that deliver [potentially unwanted programs](https://en.wikipedia.org/wiki/Potentially_unwanted_program))
 * Phishing (sites that are engaged in [phishing](https://en.wikipedia.org/wiki/phishing))
 * Scam (sites that engage in scams)
-* Malvertising (sites that deliver malvertisements)
+* Risk (sites that MAY contain malware, PUPs, or other unwanted content).
 
 [Go Back](https://github.com/cb-software/CB-Malicious-Domains/wiki)
